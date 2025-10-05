@@ -1,7 +1,7 @@
 # Insurance-management
 Insurance Smart Contract  This project implements a decentralized Insurance Management System using Solidity. The smart contract allows insurers to manage policies, accept premiums, and process claims on the Ethereum blockchain.
-Features
-Admin Functions
+# Features
+# Admin Functions
 
 Admin Control: The deployer of the contract is the admin.
 
@@ -9,7 +9,7 @@ Add Insurers: Admin can add insurers to the system.
 
 Remove Insurers: Admin can remove insurers from the system.
 
-Insurer Functions
+# Insurer Functions
 
 Deposit Funds: Insurers can deposit Ether into the contract to fund claims.
 
@@ -25,7 +25,7 @@ Pay Claims: Transfer approved claim amounts to policyholders.
 
 View Policyholder Claims: Insurers can view claim details of any policyholder.
 
-Policyholder Functions
+# Policyholder Functions
 
 Pay Premium: Policyholders can pay the premium for their policy.
 
@@ -33,8 +33,8 @@ Submit Claim: Policyholders can submit a claim against their policy coverage.
 
 Check Claim Updates: Policyholders can view insurer notes regarding their claims.
 
-Data Structures
-Policy
+# Data Structures
+# Policy
 
 name – Name of the policy.
 
@@ -52,7 +52,7 @@ duration – Duration of the policy in months.
 
 end_time – Policy end timestamp.
 
-Claim
+# Claim
 
 claimRaiser – Address of the person submitting the claim.
 
@@ -72,7 +72,7 @@ insurerNote – Notes provided by the insurer.
 
 paid – Whether the claim has been paid.
 
-Events
+# Events
 
 AddInsurer(address, string)
 
@@ -92,7 +92,7 @@ RejectClaim(address, string)
 
 PayClaim(address, string)
 
-Limitations / What This Contract Does NOT Do
+# Limitations / What This Contract Does NOT Do
 
 Does not handle multiple policies per policyholder (only one policy per address).
 
@@ -106,7 +106,7 @@ Does not include external oracle integration for validating claims (e.g., accide
 
 Does not include advanced security features like reentrancy guards (ensure insurer deposits are carefully managed).
 
-Usage
+# Usage
 
 Deploy the Contract
 
@@ -118,7 +118,7 @@ Call addInsurer(address) to add insurers.
 
 Call removeInsurer(address) to remove insurers.
 
-Insurer Actions
+# Insurer Actions
 
 Call deposit() to add funds to the contract.
 
@@ -130,7 +130,7 @@ Call approveClaim(address) or rejectClaim(address) to manage claims.
 
 Call payClaim(address) to pay approved claims.
 
-Policyholder Actions
+# Policyholder Actions
 
 Call payPremium() to pay the policy premium.
 
@@ -138,7 +138,7 @@ Call submitClaim(string, uint) to raise a claim.
 
 Call getClaimUpdate() to view insurer notes.
 
-Security Considerations
+# Security Considerations
 
 Ensure insurers deposit sufficient funds before approving claims.
 
